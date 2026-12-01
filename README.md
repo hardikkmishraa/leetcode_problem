@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0301-remove-invalid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0542-01-matrix) |
@@ -543,6 +545,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0073-set-matrix-zeroes) |
+| [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0835-image-overlap) |
@@ -598,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0543-diameter-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
@@ -612,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0128-longest-consecutive-sequence) |
+| [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [1254-number-of-closed-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
