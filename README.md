@@ -333,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0125-valid-palindrome) |
+| [0126-word-ladder-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0344-reverse-string) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0036-valid-sudoku) |
 | [0073-set-matrix-zeroes](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0073-set-matrix-zeroes) |
+| [0126-word-ladder-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0141-linked-list-cycle) |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0126-word-ladder-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
@@ -813,6 +816,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0078-subsets) |
+| [0126-word-ladder-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0216-combination-sum-iii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1096-brace-expansion-ii) |
@@ -981,5 +985,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
