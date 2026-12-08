@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0283-move-zeroes) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
@@ -566,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
 | [0835-image-overlap](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0835-image-overlap) |
@@ -625,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1020-number-of-enclaves) |
@@ -643,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [1020-number-of-enclaves](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1254-number-of-closed-islands) |
