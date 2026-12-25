@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1140-stone-game-ii) |
@@ -565,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1020-number-of-enclaves) |
@@ -663,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1202-smallest-string-with-swaps) |
@@ -719,6 +722,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/hardikkmishraa/leetcode_problem/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/hardikkmishraa/leetcode_problem/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/hardikkmishraa/leetcode_problem/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/hardikkmishraa/leetcode_problem/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
